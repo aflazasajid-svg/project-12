@@ -1,0 +1,73 @@
+/* Base styles */
+body {
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar base */
+.navbar {
+    display: flex;
+    align-items: center;
+    background-color: #1a1e23;
+    color: white;
+    padding: 10px 30px;
+    margin: 20px auto;
+    border-radius: 50px;
+    max-width: 900px;
+}
+
+/* TOP */
+.top-nav {
+    justify-content: space-between;
+}
+
+/* MIDDLE */
+.center-nav {
+    justify-content: space-between;
+    flex-direction: row-reverse;
+}
+
+/* BOTTOM */
+.bottom-nav {
+    position: relative;
+    justify-content: space-between;
+}
+
+/* Center links */
+.center-links {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 12px;
+}
+/* Contact button */
+.contact-btn {
+    background-color: #118fa6;
+    color: white;
+    padding: 6px 20px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Logo */
+.logo {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
